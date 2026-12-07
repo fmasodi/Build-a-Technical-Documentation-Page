@@ -1,0 +1,164 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f1f5f9;
+  font-family: Arial, sans-serif;
+  color: #243b53;
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* Navigation sidebar */
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 100vh;
+  background-color: #172554;
+  color: white;
+  overflow-y: auto;
+  border-right: 3px solid #2563eb;
+}
+
+#navbar header {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  padding: 25px 15px;
+  background-color: #1e3a8a;
+}
+
+.nav-link {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 18px 20px;
+  border-bottom: 1px solid #334e8a;
+  transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+  background-color: #2563eb;
+}
+
+.nav-link:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: -3px;
+}
+
+/* Main documentation */
+
+#main-doc {
+  margin-left: 280px;
+  padding: 35px;
+}
+
+.main-section {
+  background-color: white;
+  margin-bottom: 30px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px #d1d5db;
+  scroll-margin-top: 20px;
+}
+
+.main-section header {
+  font-size: 28px;
+  font-weight: bold;
+  color: #174ea6;
+  border-bottom: 2px solid #dbeafe;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Programming code examples */
+
+pre {
+  background-color: #0f172a;
+  color: #86efac;
+  padding: 20px;
+  border-radius: 8px;
+  overflow-x: auto;
+  border-left: 5px solid #22c55e;
+}
+
+code {
+  font-family: Consolas, monospace;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #52667a;
+}
+
+footer a {
+  color: #174ea6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  #navbar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    border-right: none;
+  }
+
+  #main-doc {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .main-section {
+    padding: 20px;
+  }
+
+  .main-section header {
+    font-size: 24px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .nav-link {
+    transition: none;
+  }
+}
